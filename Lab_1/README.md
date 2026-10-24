@@ -39,7 +39,7 @@
 
 <img width="200" alt="photo_4_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/d6b37737-d8ed-4720-b524-a959dee3c55f" />
 
-Повернення до головного меню та вибір параметра "погода на завтра":
+Повернення до головного меню та вибір параметра "прогноз на завтра":
 
 <img width="200" alt="photo_7_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/c27b02f1-2cb7-46f5-b517-9f6c1b795c3a" />
 
