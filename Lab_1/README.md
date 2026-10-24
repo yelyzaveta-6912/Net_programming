@@ -25,32 +25,28 @@
 # Результати
 Головне меню:
 
-<img width="200" alt="photo_1_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/66fbf9ec-e15b-4f1f-9a63-14c559c06dd9" />
+<img width="200" alt="photo_1_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/20083241-6498-40bd-99c4-5b207d3f4a67" />
 
 Вибір параметра "погода сьогодні":
 
-<img width="200" alt="photo_2_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/f5b415e1-8ac8-4f5a-afef-f4e184c3bed6" />
+<img width="200" alt="photo_2_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/d8643811-e3b0-48e0-af21-98b30dbf9d02" />
 
 Вибір параметра "Моє місцезнаходження":
 
-<img width="200" alt="photo_3_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/4861a938-88b7-4912-9a5e-8c8b729a49e0" />
+<img width="200" alt="photo_3_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/6e827656-160d-4658-9783-6b719040d329" />
 
-Кнопка надсилання свого місцезнаходження:
+Кнопка надсилання свого місцезнаходження та результат прогнозу на сьогодні за місцезнаходженням:
 
-<img width="200" alt="photo_3_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/6246897f-0721-48d5-959c-fa05cfca4c26" />
-
-Результат прогнозу на сьогодні за місцезнаходженням:
-
-<img width="200" alt="photo_4_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/86f6463b-51d7-48f9-9d7e-7b481650c893" />
+<img width="200" alt="photo_4_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/d6b37737-d8ed-4720-b524-a959dee3c55f" />
 
 Повернення до головного меню та вибір параметра "погода на завтра":
 
-<img width="200" alt="photo_7_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/bba29901-6a7f-4521-a472-a36f1dcc1c65" />
+<img width="200" alt="photo_7_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/c27b02f1-2cb7-46f5-b517-9f6c1b795c3a" />
 
 Вибір параметра зі списку "Харків":
 
-<img width="200" alt="photo_5_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/a58598cc-8853-4635-99ad-660868c42309" />
+<img width="200" alt="photo_5_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/bfc90bc5-8f8a-496f-9afa-404453485b88" />
 
 Результат прогнозу на завтра за містом Харків:
 
-<img width="200" alt="photo_6_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/2bb0fefb-a085-48bc-9b2b-c1a2162c815b" />
+<img width="200" alt="photo_6_2026-10-24_22-46-26" src="https://github.com/user-attachments/assets/39eb4dcb-ef9c-4229-a043-dd91d597e49e" />
