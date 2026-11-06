@@ -37,4 +37,4 @@ https://bank.gov.ua/admin_uploads/article/Instr_API_KURS_VAL_data.pdf
 
 <img width="373" height="73" alt="Снимок экрана 2026-11-06 131916" src="https://github.com/user-attachments/assets/52472eea-5379-489d-a691-40824b845eca" />
 
-Обидва запити успішно оброблено сервером із кодом відповіді 200 OK.
+Обидва запити успішно оброблено сервером із кодом відповіді 200.
