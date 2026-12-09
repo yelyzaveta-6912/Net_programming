@@ -1,0 +1,4 @@
+Laboratory work N 4
+Using Socket API for network applications.
+TCP file transfer test.
+Student: Yelyzaveta Hrebeniuk.
